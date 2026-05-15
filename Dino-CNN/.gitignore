@@ -1,0 +1,14 @@
+# 忽略所有模型文件
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略其他大文件
+*.log
+*.npy
+*.pkl

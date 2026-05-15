@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+env/
+envs/
+
+# Large model/data artifacts
+weight/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+data/
+dataset/
+datasets/
+
+# Generated outputs
+result/
+results/
+results_sobel/
+results_with_mask/
+f1_search_plots/
+temp_masks/
+batch_results/
+outputs/
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

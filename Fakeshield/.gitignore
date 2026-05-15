@@ -1,0 +1,17 @@
+# 模型权重
+*.ckpt
+*.safetensors
+*.pt
+*.bin
+*.h5
+*.pth
+
+# 数据集和输出
+data/
+output/
+logs/
+
+# 临时文件
+*.log
+*.tmp
+__pycache__/

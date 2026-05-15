@@ -30,6 +30,7 @@ Forgery_Lens_Group11/
 ├── Dino-CNN/              # DINO-CNN training, evaluation, and v3 pipeline code
 ├── Fakeshield/            # FakeShield DTE-FDM and MFLM source code
 ├── Detection/             # RIGID/WaRPAD baseline notes
+├── testimage/             # Small demo images for quick UI/API testing
 └── README.md
 ```
 
@@ -44,6 +45,32 @@ Large model weights, datasets, generated masks, result folders, and local enviro
 - DINO-CNN template explanation and optional Qwen2-VL report mode.
 - Mask and overlay visualization for localization-capable models.
 - Unified result schema across heterogeneous model environments.
+
+## Demo Images
+
+The `testimage/` folder contains three small images that can be used for quick smoke tests, frontend demonstrations, and API checks. These files are intentionally small and are safe to keep in Git.
+
+Example single-image request using one demo image:
+
+```bash
+curl -X POST \
+  -F "model=dino_cnn" \
+  -F "explain_mode=template" \
+  -F "file=@testimage/0d620e6cf2b0417fbf4edd0dee0ec549.jpg" \
+  http://127.0.0.1:8000/api/submit
+```
+
+Example batch request using the whole demo folder:
+
+```bash
+curl -X POST \
+  -F "model=dino_cnn" \
+  -F "folder_path=/path/to/Forgery_Lens_Group11/testimage" \
+  -F "save_dir=/path/to/Forgery_Lens_Group11/batch_results" \
+  -F "recursive=false" \
+  -F "explain_mode=template" \
+  http://127.0.0.1:8000/api/batch/submit
+```
 
 ## System Architecture
 
